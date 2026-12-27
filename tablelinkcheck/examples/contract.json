@@ -1,0 +1,25 @@
+{
+  "tables": {
+    "participants": {
+      "file": "participants.csv",
+      "columns": {
+        "id": {"required": true},
+        "age": {"type": "integer", "required": true, "min": 18, "max": 120},
+        "group": {"required": true, "choices": ["A", "B"]}
+      },
+      "primary_key": ["id"]
+    },
+    "visits": {
+      "file": "visits.csv",
+      "columns": {
+        "visit_id": {"required": true},
+        "participant_id": {"required": true},
+        "visit_date": {"type": "date", "required": true}
+      },
+      "primary_key": ["visit_id"]
+    }
+  },
+  "foreign_keys": [
+    {"table": "visits", "columns": ["participant_id"], "references": "participants", "target_columns": ["id"]}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "valid": false,
+  "row_counts": {
+    "participants": 4,
+    "visits": 3
+  },
+  "issue_count": 4,
+  "issues": [
+    {
+      "table": "participants",
+      "row": 4,
+      "column": "id",
+      "code": "duplicate_primary_key"
+    },
+    {
+      "table": "participants",
+      "row": 5,
+      "column": "age",
+      "code": "range"
+    },
+    {
+      "table": "visits",
+      "row": 4,
+      "column": "visit_date",
+      "code": "type"
+    },
+    {
+      "table": "visits",
+      "row": 3,
+      "column": "participant_id",
+      "code": "orphan_foreign_key"
+    }
+  ]
+}

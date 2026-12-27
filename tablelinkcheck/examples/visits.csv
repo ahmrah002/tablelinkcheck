@@ -1,0 +1,4 @@
+visit_id,participant_id,visit_date
+V001,P001,2026-01-01
+V002,P999,2026-01-02
+V003,P002,2026-02-30
